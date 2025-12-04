@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+
+# Data files (user-specific)
+habits.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java
+*.log
+*.jar
+*.war
+*.ear
+
